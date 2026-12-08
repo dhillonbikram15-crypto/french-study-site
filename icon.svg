@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3d6bff"/>
+      <stop offset="1" stop-color="#2140b8"/>
+    </linearGradient>
+    <linearGradient id="s" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".28"/>
+      <stop offset=".55" stop-color="#fff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="url(#g)"/>
+  <rect width="64" height="64" rx="15" fill="url(#s)"/>
+  <text x="31" y="44" font-family="Georgia, 'Times New Roman', serif" font-size="31" fill="#fff" text-anchor="middle">Fr</text>
+  <circle cx="49" cy="15" r="3.6" fill="#ff5a5f"/>
+</svg>
